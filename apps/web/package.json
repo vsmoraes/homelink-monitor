@@ -11,14 +11,14 @@
   },
   "dependencies": {
     "@ant-design/icons": "^6.3.4",
-    "@vitejs/plugin-react": "^6.3.1",
+    "@vitejs/plugin-react": "^6.4.0",
     "antd": "^6.7.4",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-router-dom": "^7.18.8",
     "recharts": "^3.11.3",
-    "typescript": "^7.0.2",
-    "vite": "^8.4.4"
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5"
   },
   "devDependencies": {
     "@types/react": "^19.3.4",
